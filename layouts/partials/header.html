@@ -1,0 +1,12 @@
+<header class="site-header">
+  <input type="checkbox" id="site-nav-toggle" class="site-nav-toggle-input" aria-label="Toggle navigation" aria-controls="site-menu">
+  <div class="site-header-bar">
+    <h1 class="site-title"><a href="{{ "/" | relURL }}">{{ site.Title }}</a></h1>
+    <label for="site-nav-toggle" class="site-menu-toggle">menu</label>
+  </div>
+  <nav id="site-menu" class="site-nav" aria-label="Main menu">
+    <ul>
+      <li><a href="{{ "/à-propos" | relURL }}" title="à propos">à propos</a></li>
+    </ul>
+  </nav>
+</header>
